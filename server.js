@@ -24,7 +24,7 @@ app.use(express.static(path.join(__dirname, "public")));
 
 // GET /
 app.get("/", (req, res) => {
-    res.send("My Week 2 API!");
+    res.sendFile(path.join(__dirname, "public", "index.html"));
 });
 
 
